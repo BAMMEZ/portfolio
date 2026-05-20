@@ -33,13 +33,13 @@ if (mobileMenu && navLinks) {
     });
 }
 
-// Typed Text Effect
+// Typed Text Effect - UPDATED with Linux/Networking focus
 const typedTextElement = document.querySelector('.typed-text');
 const texts = [
-    'Junior Data Analyst',
-    'Backend Developer', 
-    'AI & Software Intern',
-    'Health Informatics Student'
+    'Health Informatics Student',
+    'Linux & Networking Enthusiast',     // NEW - shows your interest
+    'Python Developer',
+    'Aspiring Network Administrator'    // NEW - shows your goal
 ];
 
 if (typedTextElement) {
